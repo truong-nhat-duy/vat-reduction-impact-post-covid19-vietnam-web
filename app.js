@@ -2,7 +2,7 @@
 var LS={get:function(k){try{return localStorage.getItem(k)}catch(e){return null}},set:function(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 var lang=LS.get('lang')||((navigator.language||'vi').toLowerCase().indexOf('vi')===0?'vi':'en');
 function B(en,vi){return lang==='vi'?vi:en}
-var groups={all:['Tất cả','All'],baseline:['Baseline','Baseline'],robust:['Kiểm định','Robustness'],hetero:['Dị biệt','Heterogeneity'],ddd:['DDD','DDD'],labor:['Lao động','Labor'],unsettled:['Chưa chốt','Unresolved']};
+var groups={all:['Tất cả','All'],baseline:['Baseline','Baseline'],robust:['Kiểm định','Robustness'],hetero:['Dị biệt','Heterogeneity'],ddd:['DDD','DDD'],labor:['Lao động','Labor']};
 var figs=[['raw_profit_trend','Xu hướng lợi nhuận thô','Raw profit trend'],['sdid_plot','Synthetic DiD','Synthetic DiD'],['forest_plot_hetero','Forest plot dị biệt','Heterogeneity forest plot'],['fig_forest_heterogeneity','Forest plot dị biệt (bản 2)','Heterogeneity forest plot (v2)'],['fig_psm_balance','Cân bằng covariate (PSM)','PSM covariate balance'],['operating_leverage_dist','Phân phối đòn bẩy hoạt động','Operating leverage distribution'],['policy_labor_hoarding','Kênh lao động','Labor channel'],['kaplan_meier_curve','Kaplan–Meier','Kaplan–Meier'],['exit_trend_plot','Xu hướng thoát thị trường','Exit trend']];
 var data=[],cur='all',sel=null,NS='http://www.w3.org/2000/svg';
 function fmt(x){return (x>0?'+':'')+String(x).replace('.',lang==='vi'?',':'.')}
@@ -29,5 +29,5 @@ function render(){chips();chart();detail();table();gal()}
 document.getElementById('bvi').onclick=function(){setLang('vi')};document.getElementById('ben').onclick=function(){setLang('en')};
 document.getElementById('bth').onclick=function(){var r=document.documentElement,n=r.getAttribute('data-theme')==='dark'?'light':'dark';r.setAttribute('data-theme',n);LS.set('theme',n)};
 var th=LS.get('theme');if(th)document.documentElement.setAttribute('data-theme',th);
-fetch('data/results.json?v=1108122000').then(function(r){return r.json()}).then(function(j){data=j;setLang(lang)}).catch(function(){document.getElementById('detail').textContent='Không tải được dữ liệu / Could not load data.'});
+fetch('data/results.json?v=1215080000').then(function(r){return r.json()}).then(function(j){data=j;setLang(lang)}).catch(function(){document.getElementById('detail').textContent='Không tải được dữ liệu / Could not load data.'});
 })();

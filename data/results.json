@@ -12,7 +12,5 @@
 {"id":"ddd_soe","group":"ddd","vi":"DDD: SOE","en":"DDD: SOE","est":8.456,"se":null,"stars":"***","n":null,"status":"reported","note_vi":"Độ lớn bất thường, cần kiểm tra.","note_en":"Unusually large; needs checking."},
 {"id":"labor","group":"labor","vi":"Lao động","en":"Employment","est":0.026,"se":null,"stars":"***","n":null,"status":"reported","note_vi":"","note_en":""},
 {"id":"wage","group":"labor","vi":"Quỹ lương","en":"Wage bill","est":-0.632,"se":null,"stars":"***","n":null,"status":"reported","note_vi":"","note_en":""},
-{"id":"bhxh","group":"labor","vi":"Đóng BHXH","en":"Social insurance contributions","est":0.069,"se":null,"stars":"***","n":null,"status":"reported","note_vi":"","note_en":""},
-{"id":"psm","group":"unsettled","vi":"PSM-DiD","en":"PSM-DiD","est":-0.069,"se":null,"stars":"","n":null,"status":"unresolved","note_vi":"Chạy lại cho dấu +0,069; giá trị −2,530 chưa tái lập. CHƯA XÁC MINH.","note_en":"A re-run gave +0.069; −2.530 never reproduced. UNVERIFIED."},
-{"id":"sdid","group":"unsettled","vi":"Synthetic DiD","en":"Synthetic DiD","est":-1.316,"se":0.602,"stars":"**","n":null,"status":"unresolved","note_vi":"Luận văn −1,316 (SE 0,602); file sdid_results −1,321 (SE 0,457). CHƯA XÁC MINH.","note_en":"Thesis −1.316 (SE 0.602); sdid_results file −1.321 (SE 0.457). UNVERIFIED."}
+{"id":"bhxh","group":"labor","vi":"Đóng BHXH","en":"Social insurance contributions","est":0.069,"se":null,"stars":"***","n":null,"status":"reported","note_vi":"","note_en":""}
 ]
